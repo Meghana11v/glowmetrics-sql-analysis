@@ -19,3 +19,5 @@ Note: `01_setup.sql` drops and recreates the `products` table.
 - [x] Filtering rows with `SELECT`, `FROM`, `WHERE`, `AND`, `OR` and parentheses
 - [x] Handling missing values with `IS NULL`, and telling `0` apart from `NULL`
 - [x] Solved 5 business questions on stock, ratings, price and discounts
+- [x] Filtering with lists and ranges using IN and BETWEEN
+- [x] Solved 10 business questions using basic filtering
