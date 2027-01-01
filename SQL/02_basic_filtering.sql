@@ -1,5 +1,5 @@
 -- GlowMetrics: Basic filtering
--- Concepts: SELECT, FROM, WHERE, IS NULL, AND, OR, parentheses
+-- Concepts: SELECT, FROM, WHERE, IS NULL, AND, OR, parentheses, IN, BETWEEN
 -- Run 01_setup.sql first.
 
 USE glowmetrics;
